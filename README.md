@@ -4,16 +4,11 @@
 
 ## 下载
 
-**[直接下载最新安装包：Yumilo-tv 1.1.1](https://github.com/LLL198/YUMILO-TV/releases/download/v1.1.1/Yumilo-tv-1.1.1.apk)**（或前往 [Releases 页面](https://github.com/LLL198/YUMILO-TV/releases/latest) 查看更新说明）
+**[直接下载最新安装包：Yumilo-tv 1.1.2](https://github.com/LLL198/YUMILO-TV/releases/download/v1.1.2/Yumilo-tv-1.1.2.apk)**
 
-- 📺 **大屏专属体验**：原生遥控器焦点导航，支持手机扫码一键配置 Emby / Jellyfin / Plex / 飞牛影视服务器及各类网盘挂载
-- 🎬 **双核与高刷补帧**：支持 Exo / MPV 双播放内核切换、高刷补帧（60 / 90 / 120 / 144 帧 / 匹配刷新率）、多格式字幕与弹幕
-- 🔄 **在线升级与跨端互通**：安装后可在应用设置中直接检查更新；其他平台请访问 [Android 手机/平板版](https://github.com/LLL198/Yumilo/releases/latest) ｜ [Windows 桌面版](https://github.com/LLL198/YUMILO-WINDOWS/releases/latest)
-
-## 反馈与赞助
-
-- **交流群组**：[Telegram @Yumilo1](https://t.me/Yumilo1)
-- **爱发电赞助**：[前往爱发电支持作者](https://ifdian.net/a/yumilo1)
+- 支持遥控器原生焦点导航与手机扫码快速配置媒体库服务器
+- 支持 Exo / MPV 双播放内核、高刷补帧、多格式字幕与弹幕
+- 安装此包后，可在应用设置中直接检查后续更新；其他平台下载：[Android 手机/平板版](https://github.com/LLL198/Yumilo/releases/latest) ｜ [Windows 桌面版](https://github.com/LLL198/YUMILO-WINDOWS/releases/latest)
 
 ## 免责声明
 
