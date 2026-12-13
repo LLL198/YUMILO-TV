@@ -4,7 +4,7 @@
 
 ## 下载
 
-**[直接下载最新安装包：Yumilo-tv 1.1.5](https://github.com/LLL198/YUMILO-TV/releases/download/v1.1.5/Yumilo-tv-1.1.5.apk)**
+**[直接下载最新安装包：Yumilo-tv 1.1.6](https://github.com/LLL198/YUMILO-TV/releases/download/v1.1.6/Yumilo-tv-1.1.6.apk)**
 
 - 支持遥控器原生焦点导航与手机扫码快速配置媒体库服务器
 - 支持 Exo / MPV 双播放内核、高刷补帧、多格式字幕与弹幕
